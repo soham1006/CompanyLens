@@ -47,7 +47,7 @@ A fast, accurate corporate registry search application built for Indian chartere
 │   │   └── search.ts              # Hybrid deterministic + Fuse.js search engine
 │   └── types/
 │       └── company.ts             # TypeScript interfaces
-├── ai-chats/                      # Genuine AI conversation exports (to be added manually)
+├── ai-chats/                      # Genuine AI conversation exports 
 └── package.json
 ```
 
